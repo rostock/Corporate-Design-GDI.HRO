@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" xml:space="preserve">
+    <path style="fill:#006cb7;fill-opacity:1;stroke:none" d="M94.585.005c-2.199.06-4.319.635-6.25 1.75-6.057 3.5-8.415 11.4-6.47 19.5-1.233 4.016-3.537 8.059-8.25 14.094L59.804 49.162l10.125 10.125L83.96 45.255c4.471-3.48 7.886-5.637 10.968-7 4.92 2.496 10.263 2.802 14.625.282 5.163-2.983 7.625-9.134 7.032-15.907-4.64 2.894-11.201 6.482-14.657 6.22-2.93-.283-5.5-2.481-7.406-5.876-2.052-3.656-3.214-6.503-1.656-9.75.308-.643.86-1.372 1.531-2.062 2.583-2.66 7.355-5.484 11.188-7.532-3.474-2.424-7.336-3.725-11-3.625zM50.21 58.787 33.053 75.943c-4.758 3.72-8.268 5.966-11.5 7.344-4.878-2.425-10.187-2.71-14.5-.22C1.903 86.045-.494 92.22.085 98.975c3.688-2.297 8.5-5.029 12.093-5.937.933-.236 1.821-.398 2.532-.344 3.588.273 5.487 2.737 7.625 6.344 1.985 3.349 2.627 6.664 1.406 9.343-1.5 3.126-7.926 7.021-12.75 9.594 5.565 3.901 12.119 4.857 17.281 1.875 6.027-3.482 8.39-11.324 6.5-19.375 1.193-4.072 3.476-8.124 8.188-14.187l17.375-17.375L50.21 58.787z" transform="matrix(.46984 0 0 .47368 0 0)"/>
+    <g transform="scale(.66784 .6737) rotate(-45 43.648 413.942)" style="fill:#d81920;fill-opacity:1">
+        <rect style="fill:#d81920;fill-opacity:1;stroke:none" width="67.718" height="6.654" x="-166.443" y="-309.364" ry="3.327" transform="matrix(0 -1 -1 0 0 0)"/>
+        <rect style="fill:#d81920;fill-opacity:1;stroke:none" width="44.326" height="6.654" x="283.874" y="168.948" ry="3.327"/>
+        <rect style="fill:#d81920;fill-opacity:1;stroke:none" width="18.878" height="4.07" x="178.063" y="-290.169" ry="0" transform="rotate(90)"/>
+        <rect transform="rotate(90)" ry="0" y="-325.976" x="178.063" height="4.07" width="18.878" style="fill:#d81920;fill-opacity:1;stroke:none"/>
+        <rect transform="rotate(90)" ry="0" y="-297.33" x="178.063" height="4.07" width="18.878" style="fill:#d81920;fill-opacity:1;stroke:none"/>
+        <rect style="fill:#d81920;fill-opacity:1;stroke:none" width="18.878" height="4.07" x="178.063" y="-304.492" ry="0" transform="rotate(90)"/>
+        <rect transform="rotate(90)" ry="0" y="-311.653" x="178.063" height="4.07" width="18.878" style="fill:#d81920;fill-opacity:1;stroke:none"/>
+        <rect style="fill:#d81920;fill-opacity:1;stroke:none" width="18.878" height="4.07" x="178.063" y="-318.815" ry="0" transform="rotate(90)"/>
+    </g>
+</svg>
